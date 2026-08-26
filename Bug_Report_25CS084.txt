@@ -1,0 +1,29 @@
+INTERNAL PRACTICAL EXAM — BUG REPORT
+
+Enrollment No.:
+Student Name:
+Assigned Task: Task 3 - Product Order
+Date:
+
+Instructions:
+For each correction, briefly state the original problem, your correction,
+and why the correction was required. Keep the explanation precise.
+
+Bug No. | Level          | Error / Problem Found                                      | Correction Made                                      | Reason
+----------------------------------------------------------------------------------------------------------------------------------------------------------------
+1.      | SIMPLE LEVEL   | Missing : after text-align                                  | Added : after text-align                             | Correct CSS syntax is text-align: center;
+2.      | SIMPLE LEVEL   | Incorrect CSS selector for orderBox                          | Changed orderBox to #orderBox                         | orderBox is an ID, so # is required
+3.      | SIMPLE LEVEL   | Padding value has no unit                                    | Changed padding: 20 to padding: 20px                  | CSS length values require a valid unit
+4.      | SIMPLE LEVEL   | onclick calls calculate() instead of calculateBill()         | Changed onclick="calculate()" to calculateBill()      | The existing JavaScript function is calculateBill()
+5.      | SIMPLE LEVEL   | Incorrect DOM method getElementByID()                        | Changed to getElementById()                            | JavaScript method name is case-sensitive
+6.      | MEDIUM LEVEL   | Product ID mismatch: products vs product                     | Changed products to product                           | HTML select element has id="product"
+7.      | MEDIUM LEVEL   | Quantity input uses type="text"                              | Changed to type="number" min="1"                     | HTML5 number control allows positive quantities
+8.      | MEDIUM LEVEL   | Mobile price is set to Rs. 2000                              | Changed price from 2000 to 20000                      | Mobile price specified in HTML is Rs. 20000
+9.      | MEDIUM LEVEL   | Bill output uses incorrect ID "bill"                         | Changed bill to billBox                               | The actual bill container has id="billBox"
+10.     | MEDIUM LEVEL   | Required-field validation is incomplete and uses &&         | Validated customer, product and quantity separately  | All required fields must be checked and invalid input must stop execution
+11.     | DIFFICULT LEVEL| Total uses price + quantity                                 | Changed to price * quantity                           | Total Amount = Product Price × Quantity
+12.     | DIFFICULT LEVEL| Quantity is not properly validated                           | Added numeric and positive quantity validation        | Empty, zero, negative and invalid quantities must be rejected
+13.     | DIFFICULT LEVEL| Customer Type is not validated                               | Validated Regular/Premium and Cancel/empty input      | Only Regular or Premium are accepted
+14.     | DIFFICULT LEVEL| Confirmation asks "Do you want to cancel this order?"       | Changed to "Do you want to place this order?"         | Confirmation must ask whether the user wants to place the order
+15.     | DIFFICULT LEVEL| Billing flow is in incorrect order and cancel does not stop  | Corrected validation, calculation, confirmation, bill | Program must follow the required complete billing workflow
+
